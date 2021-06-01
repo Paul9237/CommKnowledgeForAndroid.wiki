@@ -1,1 +1,1 @@
-Welcome to the CommKnowledgeForAndroid wiki!
+**主要是知识收集工作，便于自己翻阅，大部分内容来自复制粘贴**
